@@ -14,6 +14,6 @@ The gradle cucumber plugin provides the ability to run cucumber acceptance tests
 
 # Wiki Content
 
-Installation  
+[Installation](https://github.com/samueltbrown/gradle-cucumber-plugin/wiki/Installation)  
 Usage  
 Roadmap  
