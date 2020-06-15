@@ -1,4 +1,7 @@
-The gradle cucumber plugin provides the ability to run cucumber acceptance tests directly from a gradle build. The plugin utilizes the cucumber CLI provided by the cucumber-jvm project and should support any of the languages utilized in cucumber-jvm.
+The gradle cucumber plugin provides the ability to run cucumber acceptance 
+tests directly from a gradle build. The plugin uses the CLI provided by
+[Cucumber-JVM](http://cucumber.io) and should support any of the 
+languages utilised in Cucumber-JVM.
 
 # Inactive contributors
 
@@ -11,9 +14,3 @@ The gradle cucumber plugin provides the ability to run cucumber acceptance tests
 # Active contributors
 
 [Greg Munt](https://github.com/gregmunt)  
-
-# Wiki Content
-
-[Installation](https://github.com/samueltbrown/gradle-cucumber-plugin/wiki/Installation)  
-Usage  
-Roadmap  
