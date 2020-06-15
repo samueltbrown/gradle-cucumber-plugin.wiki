@@ -60,7 +60,7 @@ For example:
 ```groovy
   cucumber 
   {
-    glueDirs = ['classpath:my.glue.package']
+      glueDirs = ['classpath:my.glue.package']
   }
 ``` 
 
